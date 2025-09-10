@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title> registration form </title>
+</head>
+<body>
+<h2> registration form </h2>
+<label for="fname"> fisrt name </label><br>
+<input type="text" id="fname" name="fname" requried ><br><br>
+<label for="lname"> last name </label><br>
+<input type="text" id="lname" name="lname" requried><br><br>
+<label for="email"> email </label><br>
+<input type="text" id="email" name="email" requried ><br><br>
+<label for="password"> password </label><br>
+<input type="password" id="password" name="password" requried ><br><br>
+<label> gender</label><br>
+<input type="radio" id="male" name="male" value="male"><br>
+<label for="male"> male </label><br>
+<input type="radio" id="female" name="female" value="female"><br>
+<label for="female"> female </label><br>
+<input type="submit" name="register">
+</form>
+</body>
+</html>
